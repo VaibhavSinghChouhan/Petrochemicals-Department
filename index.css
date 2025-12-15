@@ -1,0 +1,98 @@
+        body {
+            font-family: Arial, sans-serif; /* Easy to read font */
+            margin: 0;
+            background-color: #f0f2f5;
+        }
+
+        /* The Top Header */
+        header {
+            background-color: #007bff; /* Blue color */
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* The Main Container for all content */
+        .container {
+            width: 90%;
+            max-width: 800px;
+            margin: 20px auto; /* Centers the box */
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+        }
+
+        /* --- DASHBOARD GRID (The Icons) --- */
+        .grid-menu {
+            display: grid; 
+            grid-template-columns: 1fr 1fr; /* Two columns */
+            gap: 15px;
+        }
+
+        .menu-item {
+            background-color: #e9ecef;
+            padding: 20px;
+            text-align: center;
+            border-radius: 8px;
+            cursor: pointer; /* Shows a hand icon on hover */
+            border: 2px solid transparent;
+        }
+
+        .menu-item:hover {
+            border-color: #007bff; /* Blue border on hover */
+            background-color: #ddeeff;
+        }
+
+        .icon {
+            font-size: 30px;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        /* --- PAGES (Tabs) --- */
+        /* By default, we hide all pages. JavaScript will show them. */
+        .page {
+            display: none; 
+        }
+
+        /* The 'active' class makes a page visible */
+        .active {
+            display: block;
+        }
+
+        /* Buttons and Inputs */
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 10px;
+            box-sizing: border-box; /* Fixes padding issues */
+        }
+
+        button {
+            padding: 10px 20px;
+            background-color: #28a745; /* Green */
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        .back-btn {
+            background-color: #6c757d; /* Grey */
+            margin-bottom: 15px;
+        }
+
+        /* Simple Table Styling */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
